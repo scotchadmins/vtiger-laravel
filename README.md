@@ -498,3 +498,7 @@ This package is based upon [Clystnet/Vtiger](https://github.com/Clystnet/Vtiger)
 
 This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification.
 Contributions of any kind welcome!
+
+## Integration support
+
+For help integrating Laravel applications with vTiger, see [Laravel development at Xirgosoft Technologies](https://xirgosoft.com/services/laravel-development/).
